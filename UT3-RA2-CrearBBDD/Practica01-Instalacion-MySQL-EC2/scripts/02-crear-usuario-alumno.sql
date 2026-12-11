@@ -1,0 +1,1 @@
+CREATE USER 'alumnomario'@'%' IDENTIFIED BY 'PasswordSegura123';
